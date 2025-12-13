@@ -1,0 +1,53 @@
+[project]
+name = "slcas"
+version = "0.1.0"
+description = "System Load & Cascade Analysis Suite – nonlinear state-space engine for stress forecasting and cascade simulation."
+authors = [
+    { name = "Aysha", email = "your_email@example.com" }
+]
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+
+# Core runtime dependencies your engine actually uses
+dependencies = [
+    "numpy",
+    "pandas",
+    "pyyaml",
+    "pydantic",
+    "networkx",
+    "scipy",
+    "numba",
+    "statsmodels",
+    "matplotlib",
+    "seaborn",
+    "plotly",
+    "typer",
+    "rich",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "ruff",
+    "mypy",
+]
+
+[project.scripts]
+slcas = "slcas.cli:app"   # THIS makes the CLI command work
+
+[tool.black]
+line-length = 90
+
+[tool.ruff]
+line-length = 90
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
