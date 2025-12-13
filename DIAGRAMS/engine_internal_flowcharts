@@ -1,0 +1,30 @@
+flowchart LR
+    A[Ingest Data] --> B[Load Config]
+    B --> C[Resolve Ontology]
+    C --> D[Build Nodes]
+    C --> E[Build Edges]
+
+    D --> F[Initialize State]
+    E --> F
+
+    F --> G[Base State]
+    F --> H[Stress State]
+    F --> I[Latent State]
+
+    G --> J[Simulation Loop]
+    H --> J
+    I --> J
+
+    J --> K[Propagate Effects]
+    K --> L[Apply Cascade Logic]
+    L --> M[Check Thresholds]
+    M --> N[Aggregate Signals]
+
+    N --> O[Compute KPIs]
+    O --> P[Score Risk]
+    P --> Q[Register Events]
+
+    Q --> R[Package Outputs]
+    R --> S[Generate Summary]
+    S --> T[Metrics Tables]
+    S --> U[Graph-Ready Outputs]
