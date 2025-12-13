@@ -1,0 +1,23 @@
+flowchart LR
+    subgraph DEV[Developer / Engine Environment]
+        A[Configs]
+        B[Simulation Engine]
+        C[Full State Access]
+    end
+
+    subgraph SEC[Encrypted Boundary]
+        D[Encrypted Artifact Bundle]
+    end
+
+    subgraph CLIENT[Client / UI Environment]
+        E[Read-Only UI]
+        F[KPIs & Visuals]
+        G[No Internals]
+    end
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
