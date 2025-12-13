@@ -1,0 +1,16 @@
+domains:
+  manufacturing:
+    submodules:
+      - production
+      - inventory
+      - maintenance
+
+  logistics:
+    submodules:
+      - routing
+      - capacity
+
+  healthcare:
+    submodules:
+      - admissions
+      - resources
