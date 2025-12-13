@@ -46,9 +46,13 @@ line-length = 90
 [tool.mypy]
 python_version = "3.10"
 ignore_missing_imports = true
+[tool.setuptools.packages.find]
+include = ["slcascore*"]
+exclude = ["tests*", "TESTS*", "ui*", "UI*", "diagrams*", "DIAGRAMS*"]
 
 [build-system]
 requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
+
 
 
