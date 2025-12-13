@@ -35,7 +35,7 @@ These tests validate internal correctness in isolation.
 
  `examples/`
   Runnable scenario demonstrations intended for inspection and manual execution.
-  These scripts are **not assertions-based tests**, but controlled validation scenarios that:
+  These scripts are *not assertions-based tests*, but controlled validation scenarios that:
     - inject structured stress signals
     - demonstrate causal propagation and lag
     - show threshold-based state transitions
@@ -47,6 +47,10 @@ Included examples:
   - Feedback loop stability
   - Real-world public data proxy (Port of Los Angeles TEU throughput)
 
+Data Sources
+
+  - Port of Los Angeles – Monthly Container Statistics (public)
+    Used as a logistics stress proxy in validation examples.
 
 Running Tests
 
