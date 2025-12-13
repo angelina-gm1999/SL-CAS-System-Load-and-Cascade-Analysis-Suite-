@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>SLCAS Diagnostic Report</title>
+</head>
+<body>
+
+<h1>System Load & Cascade Analysis Report</h1>
+
+<h2>Summary</h2>
+<p>{{ summary }}</p>
+
+<h2>Heatmap</h2>
+<pre id="heatmap">{{ heatmap_json }}</pre>
+
+<h2>Cascade Graph</h2>
+<pre id="cascade">{{ cascade_json }}</pre>
+
+<h2>KPI Timeseries</h2>
+<pre id="kpis">{{ kpi_json }}</pre>
+
+<h2>Risk Summary</h2>
+<pre id="risk">{{ risk_json }}</pre>
+
+</body>
+</html>
