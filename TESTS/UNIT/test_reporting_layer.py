@@ -1,6 +1,7 @@
 import pytest
-
 pytest.importorskip("reportlab")
+
+from slcascore.interface.reporting import ...
 
 from pathlib import Path
 from slcascore.interface.reporting import (
@@ -53,3 +54,4 @@ def test_plot_embed():
     s = embed_plot_json(d)
     assert '"a": 1' in s
     assert '"b": [1, 2, 3]' in s
+
