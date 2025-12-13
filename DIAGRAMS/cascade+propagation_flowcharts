@@ -1,0 +1,5 @@
+flowchart LR
+    A[Node A\nNormal Load] -->|Latency Spillover| B[Node B\nElevated Stress]
+    B -->|Variance Amplification| C[Node C\nUnstable]
+    C -->|Threshold Breach| D[Node D\nFailure Mode]
+    D -->|Cascade Activation| E[Node E\nDownstream Impact]
