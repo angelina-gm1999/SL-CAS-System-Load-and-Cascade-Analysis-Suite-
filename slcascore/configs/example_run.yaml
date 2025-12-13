@@ -1,8 +1,0 @@
-name: example-run
-description: "Testing the config loader"
-data_sources:
-  - path: "data/raw/example.csv"
-    kind: "csv"
-dt: 1.0
-horizon_steps: 10
-random_seed: 42
