@@ -1,3 +1,7 @@
+import pytest
+
+pytest.importorskip("reportlab")
+
 from pathlib import Path
 from slcascore.interface.reporting import (
     TemplateRenderer,
