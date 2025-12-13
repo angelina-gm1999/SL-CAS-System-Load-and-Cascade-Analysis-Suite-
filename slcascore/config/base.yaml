@@ -1,0 +1,24 @@
+# Universal SL-CAS Base Skeleton
+# This file defines the absolute minimal graph structure
+# every simulation/pipeline expects before loading any
+# sector-specific overlays.
+
+nodes:
+  - id: system.root
+    name: System Root Node
+    domain: core
+    critical: true
+
+metrics:
+  - id: health.core
+    name: Core Health Score
+    node_id: system.root
+    transform: identity
+
+kpis:
+  - id: stability.global
+    name: Global Stability
+    formula: "health.core"
+    description: "Baseline KPI representing overall system well-being."
+
+edges: []

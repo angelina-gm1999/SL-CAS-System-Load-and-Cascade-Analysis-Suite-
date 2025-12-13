@@ -1,0 +1,46 @@
+# Manufacturing Sector Preset
+
+nodes:
+  - id: manufacturing.production
+    name: Production Line
+    domain: manufacturing
+    critical: true
+
+  - id: manufacturing.inventory
+    name: Inventory Buffer
+    domain: manufacturing
+    critical: false
+
+  - id: manufacturing.maintenance
+    name: Maintenance Scheduling
+    domain: manufacturing
+    critical: true
+
+edges:
+  - from: manufacturing.production
+    to: manufacturing.inventory
+    weight: 0.7
+    lag: 1
+    type: linear
+
+  - from: manufacturing.inventory
+    to: manufacturing.production
+    weight: 0.3
+    lag: 1
+    type: saturating
+
+metrics:
+  - id: production.load
+    node_id: manufacturing.production
+    name: Production Load
+    transform: log
+
+  - id: inventory.level
+    node_id: manufacturing.inventory
+    name: Inventory Level
+    transform: log1p
+
+kpis:
+  - id: production.health
+    name: Production Health
+    formula: "exp(-production.load)"

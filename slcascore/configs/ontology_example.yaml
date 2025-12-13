@@ -1,0 +1,28 @@
+nodes:
+  - id: "node_A"
+    name: "Logistics Hub A"
+    domain: "logistics"
+    critical: true
+  - id: "node_B"
+    name: "Plant B"
+    domain: "production"
+    critical: false
+
+edges:
+  - from_id: "node_A"
+    to_id: "node_B"
+    weight: 0.8
+    lag_steps: 1
+
+metrics:
+  - id: "metric_load_A"
+    name: "Load at Hub A"
+    unit: "%"
+    node_id: "node_A"
+    transform: "logit"
+
+kpis:
+  - id: "kpi_resilience_A"
+    name: "Resilience of Hub A"
+    formula: "1 - metric_load_A"
+    description: "Toy example KPI"

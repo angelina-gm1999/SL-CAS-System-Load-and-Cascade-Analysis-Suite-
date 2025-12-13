@@ -1,0 +1,35 @@
+# Healthcare Sector Preset
+
+nodes:
+  - id: healthcare.admissions
+    name: Patient Admissions
+    domain: healthcare
+    critical: true
+
+  - id: healthcare.resources
+    name: Resource Availability
+    domain: healthcare
+    critical: true
+
+edges:
+  - from: healthcare.admissions
+    to: healthcare.resources
+    weight: 0.9
+    lag: 1
+    type: linear
+
+metrics:
+  - id: admissions.rate
+    node_id: healthcare.admissions
+    name: Admission Rate
+    transform: log
+
+  - id: resources.load
+    node_id: healthcare.resources
+    name: Resource Load
+    transform: log
+
+kpis:
+  - id: healthcare.stress
+    name: Healthcare Stress
+    formula: "admissions.rate + resources.load"
