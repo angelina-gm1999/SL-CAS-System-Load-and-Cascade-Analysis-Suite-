@@ -39,3 +39,11 @@ Technical Characteristics:
     Simulation logic is isolated from downstream visualization or reporting interfaces, supporting secure and controlled deployment.
 
 SL-CAS is intended as a backend analysis engine for engineers, analysts, and technical teams working on operational risk, resilience planning, and system diagnostics.
+
+Quick Demo
+
+Run a real-world validation scenario using public Port of Los Angeles container throughput
+data as a logistics stress proxy:
+
+```bash
+python tests/examples/run_port_la_teu.py
