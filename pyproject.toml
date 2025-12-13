@@ -24,10 +24,14 @@ dev = ["pytest", "black", "ruff", "mypy"]
 
 [project.scripts]
 slcas = "slcas.cli:app"
-
 [tool.setuptools]
-packages = ["slcascore"]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
 
 [build-system]
 requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
+
