@@ -14,3 +14,5 @@ app.command("run")(run_command)
 
 def main():
     app()
+
+#remember to update someday and create better data extraction systems
