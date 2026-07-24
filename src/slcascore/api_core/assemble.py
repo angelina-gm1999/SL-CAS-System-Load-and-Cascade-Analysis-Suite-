@@ -46,8 +46,6 @@ def _normalize_raw_edges(edges: List[Any]) -> List[Dict[str, Any]]:
 
 def build_engine(bundle, run_config, rng: np.random.Generator):
     """
-    Build a v2 SimulationEngine aligned with your PDF code.
-
     bundle is expected to carry (as in your project):
       - nodes: dict-like of node_id -> NodeSpec-ish (or placeholders)
       - edges: list of raw edge dicts OR EdgeSpec-ish objects
